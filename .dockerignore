@@ -1,0 +1,10 @@
+# Dockerfile 이 `COPY . .` 를 쓰므로, 서버 실행에 필요 없는 건 여기서 걸러야 이미지가 가벼워진다.
+node_modules
+data
+
+# 안드로이드 앱 프로젝트 — 서버 이미지와 무관(수백 MB).
+mobile
+
+.git
+.gitignore
+*.log

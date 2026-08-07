@@ -1,0 +1,17 @@
+{
+  "name": "takoyaki-box-android",
+  "version": "1.0.0",
+  "description": "타코야키 박스 안드로이드 앱 — webdist 를 APK 안에 담고 클라우드 서버에 접속한다.",
+  "scripts": {
+    "prepare:web": "node scripts/prepare-web.mjs",
+    "sync": "npm run prepare:web && npx cap sync android",
+    "open": "npx cap open android",
+    "build:apk": "npm run sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.5.0",
+    "@capacitor/cli": "^8.5.0",
+    "@capacitor/core": "^8.5.0"
+  },
+  "private": true
+}

@@ -1,0 +1,23 @@
+node_modules/
+
+# 준비 스크립트가 ../webdist 에서 만들어내는 사본 — 원본이 레포에 있으므로 커밋하지 않는다.
+www/
+
+# Capacitor 가 app.config.json 에서 생성.
+capacitor.config.json
+
+# Capacitor sync 가 www 에서 복사해 넣는 사본.
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/res/xml/config.xml
+
+# 준비 스크립트가 app.config.json 에서 생성.
+android/app/src/main/res/xml/network_security_config.xml
+
+# Gradle 빌드 산출물.
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/capacitor-cordova-android-plugins/
+*.apk
